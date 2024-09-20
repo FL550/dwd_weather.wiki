@@ -47,5 +47,20 @@ In the following dialogue select to configure a map. After you have completed th
 
 To show the image on your dashboard, add the camera entity in a `picture-entity` card.
 
+Example images:
+
+#### 1.
+<img src="https://github.com/user-attachments/assets/6ea011a9-017d-4f1e-97e0-bc13c90b7777" width=50%>
+
+#### 2.
+<img src="https://github.com/user-attachments/assets/1b6a4d6b-98e6-43ce-a3d2-4a4711e5e876" width=50%>
+
+#### 3.
+<img src="https://github.com/user-attachments/assets/66de8e53-1d7f-436f-ae09-3f5323dcd6bf" width=50%>
+
+#### 4.
+<img src="https://github.com/user-attachments/assets/7fc41ae5-e945-44ca-a32c-812a0c1d88e9" width=80%>
+
+
 ### The precipitation radar is not updated correctly
 To enable a smoother playback, you have to select "live" instead of "auto" for the camera_view in the `picture-entity` card.
