@@ -1,7 +1,8 @@
 # FAQ
 
-- [How to get daily max/min values](url)
-- [How to add a weather chart?](url)
+- [How to get daily max/min values](https://github.com/FL550/dwd_weather/wiki#how-to-get-daily-maxmin-values)
+- [How to add a weather chart?](https://github.com/FL550/dwd_weather/wiki#how-to-add-a-weather-chart)
+- [The precipitation radar is not updated correctly](https://github.com/FL550/dwd_weather/wiki#the-precipitation-radar-is-not-updated-correctly)
 
 ***
 
