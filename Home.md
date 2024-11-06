@@ -66,7 +66,7 @@ template:
         unit_of_measurement: "°C"
 ```
       
-### How to add a weather chart?
+## How to add a weather chart?
 
 You first have to configure a new entity, which is done by adding this integration again. You can use this link to go directly to the configuration:
 [![Open your Home Assistant instance and start setting up this integration.](https://my.home-assistant.io/badges/config_flow_start.svg)](https://my.home-assistant.io/redirect/config_flow_start/?domain=dwd_weather)
@@ -90,5 +90,5 @@ Example images:
 <img src="https://github.com/user-attachments/assets/7fc41ae5-e945-44ca-a32c-812a0c1d88e9" width=80%>
 
 
-### The precipitation radar is not updated correctly
+## The precipitation radar is not updated correctly
 To enable a smoother playback, you have to select "live" instead of "auto" for the camera_view in the `picture-entity` card.
